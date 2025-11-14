@@ -1,0 +1,28 @@
+{
+    "name": "microbit speak",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "SignVoiceGlove": "github:bleedingnight2442/signvoiceglove#master",
+        "audio-recording": "*",
+        "koi": "github:kittenbot/pxt-koi#v0.6.8"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.0.18",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
